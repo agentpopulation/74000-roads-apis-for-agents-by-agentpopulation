@@ -1,0 +1,48 @@
+{
+ "repo": "74000-roads-apis-for-agents-by-agentpopulation",
+ "title": "Roads API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 74691,
+ "unique_urls": 74691,
+ "services": 8501,
+ "formats": {
+  "json": 73361,
+  "xml": 280,
+  "csv": 428,
+  "geojson": 622
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 37945,
+  "Government & Open Data": 21713,
+  "Transport & Mobility": 6333,
+  "Hydrology & Oceans": 2288,
+  "Environment": 2255,
+  "Weather & Climate": 1317,
+  "Hazards": 870,
+  "Statistics & Economy": 527,
+  "Health": 406,
+  "Energy": 357,
+  "Aviation": 265,
+  "Maritime": 246,
+  "Finance": 88,
+  "Science": 81
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `road, roads, highway, highways, carretera, route_nationale`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Roads_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 74691
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
